@@ -2,7 +2,7 @@
 
 > **Dự án STEM-STEAM:** Điểm danh tự động bằng mã QR & Quản lý tủ điện thoại 50 ô trong giờ học  
 > **Tác giả:** Thầy Trương Minh Điệp — **TT GDNN-GDTX THỦ ĐỨC**  
-> **Hệ sinh thái giáo dục số:** [thaydiep.pro](https://thaydiep.pro) • [montinhoc.vercel.app](https://montinhoc.vercel.app)
+> **Hệ sinh thái giáo dục số:** [thaydieppro.vercel.app](https://thaydieppro.vercel.app/) • [montinhoc.vercel.app](https://montinhoc.vercel.app)
 
 ---
 

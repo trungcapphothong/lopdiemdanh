@@ -81,7 +81,7 @@ const STEM_STEPS = [
     step: '05',
     title: 'Trình bày, Đánh giá & Nhân rộng',
     detail:
-      'Triển khai thực tế tại TT GDNN-GDTX THỦ ĐỨC, xuất báo cáo Excel/Google Sheets cho GVCN và chia sẻ mở trong hệ sinh thái giáo dục số thaydiep.pro.',
+      'Triển khai thực tế tại TT GDNN-GDTX THỦ ĐỨC, xuất báo cáo Excel/Google Sheets cho GVCN và chia sẻ mở trong hệ sinh thái giáo dục số thaydieppro.vercel.app.',
   },
 ];
 
@@ -103,12 +103,12 @@ export default function AboutStemPage() {
 
         <div className="flex flex-wrap items-center gap-3 pt-1">
           <a
-            href="https://thaydiep.pro"
+            href="https://thaydieppro.vercel.app/"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-teal-500 hover:bg-teal-400 text-slate-950 font-bold text-sm transition-colors"
           >
-            Hệ sinh thái thaydiep.pro
+            Hệ sinh thái thaydieppro.vercel.app
             <ExternalLink className="w-4 h-4" />
           </a>
           <a

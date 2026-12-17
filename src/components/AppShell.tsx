@@ -70,12 +70,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               </Link>
               <span className="text-slate-600">•</span>
               <a
-                href="https://thaydiep.pro"
+                href="https://thaydieppro.vercel.app/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-slate-300 hover:text-teal-300 transition-colors"
               >
-                thaydiep.pro
+                thaydieppro.vercel.app
               </a>
               <span className="text-slate-600">•</span>
               <a
@@ -230,12 +230,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               Hồ sơ STEM
             </Link>
             <a
-              href="https://thaydiep.pro"
+              href="https://thaydieppro.vercel.app/"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-teal-600 dark:hover:text-teal-400"
             >
-              thaydiep.pro
+              thaydieppro.vercel.app
             </a>
             <a
               href="https://montinhoc.vercel.app"
