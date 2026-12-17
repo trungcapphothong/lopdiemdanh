@@ -20,6 +20,7 @@ import {
   VolumeX,
 } from 'lucide-react';
 import { useAttendance } from '@/context/AttendanceContext';
+import { resolvePortalUrl } from '@/config/ecosystem';
 
 const NAV_ITEMS = [
   { href: '/scan', label: 'Trạm Quét QR', shortLabel: 'Quét QR', icon: QrCode },
@@ -42,6 +43,10 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     toggleDarkMode,
     syncQueueNow,
   } = useAttendance();
+
+  const portal = hydrated
+    ? resolvePortalUrl()
+    : { url: 'https://thaydieppro.vercel.app/', label: 'thaydieppro.vercel.app', isLan: false };
 
   return (
     <div className="min-h-screen flex flex-col bg-[#f8fafc] dark:bg-[#0b1120] text-slate-900 dark:text-slate-100 transition-colors duration-200">
@@ -70,12 +75,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               </Link>
               <span className="text-slate-600">•</span>
               <a
-                href="https://thaydieppro.vercel.app/"
+                href={portal.url}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-slate-300 hover:text-teal-300 transition-colors"
               >
-                thaydieppro.vercel.app
+                {portal.label}
               </a>
               <span className="text-slate-600">•</span>
               <a
@@ -230,12 +235,12 @@ export function AppShell({ children }: { children: React.ReactNode }) {
               Hồ sơ STEM
             </Link>
             <a
-              href="https://thaydieppro.vercel.app/"
+              href={portal.url}
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-teal-600 dark:hover:text-teal-400"
             >
-              thaydieppro.vercel.app
+              {portal.label}
             </a>
             <a
               href="https://montinhoc.vercel.app"
