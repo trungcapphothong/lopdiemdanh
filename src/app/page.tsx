@@ -85,8 +85,8 @@ export default function HomePage() {
     },
     {
       href: '/locker',
-      title: '2. Sơ đồ Tủ Điện Thoại (50 Ô)',
-      desc: 'Lưới tủ trực quan từ Ô 01 đến Ô 50. Chạm trực tiếp từng ô để xác nhận đã cất điện thoại chỉ trong 10 giây đầu giờ.',
+      title: '2. Sơ đồ Tủ Điện Thoại (60 Ô)',
+      desc: 'Lưới tủ trực quan từ Ô 01 đến Ô 60 (sĩ số tới 60 học viên). Chạm trực tiếp từng ô để xác nhận đã cất điện thoại chỉ trong 10 giây.',
       icon: Grid3X3,
       accent: 'bg-teal-600 text-white',
       cta: 'Mở Sơ đồ Tủ',

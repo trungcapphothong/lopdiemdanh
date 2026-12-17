@@ -311,7 +311,7 @@ export function AttendanceProvider({ children }: { children: React.ReactNode }) 
   }, []);
 
   const addClass = useCallback(
-    (rawCode: string, lockerCount = 50, homeroom?: string) => {
+    (rawCode: string, lockerCount = 60, homeroom?: string) => {
       const code = rawCode.trim().toUpperCase();
       if (!code) return false;
       if (classes.some((c) => c.code.toUpperCase() === code)) return false;

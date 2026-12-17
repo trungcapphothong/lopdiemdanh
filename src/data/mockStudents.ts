@@ -1,12 +1,12 @@
 import type { AttendanceRecord, ClassGroup, SessionShift, Student } from '@/types/attendance';
 
 export const DEFAULT_CLASSES: ClassGroup[] = [
-  { code: '12A2', name: 'Lớp 12A2', lockerCount: 50, homeroom: 'Thầy Trương Minh Điệp' },
-  { code: '10A5', name: 'Lớp 10A5', lockerCount: 50, homeroom: 'Thầy Trương Minh Điệp' },
-  { code: '10A3', name: 'Lớp 10A3', lockerCount: 50 },
-  { code: '11A4', name: 'Lớp 11A4', lockerCount: 50 },
-  { code: '12T2', name: 'Lớp 12T2', lockerCount: 50 },
-  { code: '12T3', name: 'Lớp 12T3', lockerCount: 50 },
+  { code: '12A2', name: 'Lớp 12A2', lockerCount: 60, homeroom: 'Thầy Trương Minh Điệp' },
+  { code: '10A5', name: 'Lớp 10A5', lockerCount: 60, homeroom: 'Thầy Trương Minh Điệp' },
+  { code: '10A3', name: 'Lớp 10A3', lockerCount: 60 },
+  { code: '11A4', name: 'Lớp 11A4', lockerCount: 60 },
+  { code: '12T2', name: 'Lớp 12T2', lockerCount: 60 },
+  { code: '12T3', name: 'Lớp 12T3', lockerCount: 60 },
 ];
 
 const NAMES_12A2: string[] = [
@@ -60,6 +60,16 @@ const NAMES_12A2: string[] = [
   'Trương Hoàng Việt',
   'Nguyễn Ngọc Tường Vy',
   'Trần Thị Hải Yến',
+  'Lê Gia Hào',
+  'Phạm Thị Bích Hằng',
+  'Nguyễn Thanh Kiệt',
+  'Trần Ngọc Khánh Linh',
+  'Võ Hoàng Minh Nam',
+  'Đặng Bảo Như',
+  'Bùi Quốc Phong',
+  'Đỗ Thị Mỹ Phượng',
+  'Hồ Minh Quang',
+  'Ngô Thị Thanh Trúc',
 ];
 
 const NAMES_10A5: string[] = [
@@ -113,6 +123,16 @@ const NAMES_10A5: string[] = [
   'Trương Minh Tuấn',
   'Nguyễn Thảo Vy',
   'Trần Hoàng Yến',
+  'Lê Bảo Châu',
+  'Phạm Minh Hải',
+  'Huỳnh Ngọc Hương',
+  'Võ Gia Khánh',
+  'Đặng Thanh Loan',
+  'Bùi Nhật Nam',
+  'Đỗ Ngọc Phương',
+  'Hồ Quốc Thái',
+  'Ngô Thảo Trinh',
+  'Dương Anh Vũ',
 ];
 
 const NAMES_EXTRA_SAMPLE: string[] = [

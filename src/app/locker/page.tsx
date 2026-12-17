@@ -61,7 +61,7 @@ export default function LockerPage() {
   const activeClassObj = classes.find((c) => c.code === settings.selectedClass);
   const slotCount = useMemo(() => {
     const maxLocker = classStudents.reduce((m, s) => Math.max(m, s.lockerNumber), 0);
-    return Math.max(50, activeClassObj?.lockerCount ?? 50, maxLocker);
+    return Math.max(60, activeClassObj?.lockerCount ?? 60, maxLocker);
   }, [classStudents, activeClassObj]);
 
   const stats = useMemo(() => {
