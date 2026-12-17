@@ -46,7 +46,7 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 
   const portal = hydrated
     ? resolvePortalUrl()
-    : { url: 'https://thaydieppro.vercel.app/', label: 'thaydieppro.vercel.app', isLan: false };
+    : { url: 'https://thaydiepro.vercel.app', label: 'thaydiepro.vercel.app', isLan: false };
 
   return (
     <div className="min-h-screen flex flex-col bg-[#f8fafc] dark:bg-[#0b1120] text-slate-900 dark:text-slate-100 transition-colors duration-200">

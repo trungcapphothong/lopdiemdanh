@@ -1,0 +1,21 @@
+name: thaydiep-lan-server
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_SITE_URL: http://192.168.1.168:3000
+        NEXT_PUBLIC_LAN_PORTAL_URL: http://192.168.1.168:3000
+        NEXT_PUBLIC_LAN_DIEMDANH_URL: http://192.168.1.168:3001
+    container_name: lopdiemdanh-lan-app
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - TZ=Asia/Ho_Chi_Minh
+      - NEXT_PUBLIC_SITE_URL=http://192.168.1.168:3000
+      - NEXT_PUBLIC_LAN_PORTAL_URL=http://192.168.1.168:3000
+      - NEXT_PUBLIC_LAN_DIEMDANH_URL=http://192.168.1.168:3001
