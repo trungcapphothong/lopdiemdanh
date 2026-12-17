@@ -19,10 +19,20 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://lopdiemdanh.vercel.app'),
   title: 'Lopdiemdanh.vercel.app | Điểm danh QR & Quản lý Điện thoại - STEM',
   description:
     'Hệ thống Điểm danh tự động bằng mã QR & Quản lý tủ điện thoại 50 ô trong giờ học — Dự án STEM-STEAM của Thầy Trương Minh Điệp, TT GDNN-GDTX THỦ ĐỨC.',
   manifest: '/manifest.json',
+  openGraph: {
+    type: 'website',
+    url: 'https://lopdiemdanh.vercel.app/',
+    siteName: 'Lopdiemdanh.vercel.app',
+    title: 'Lopdiemdanh.vercel.app | Điểm danh QR & Quản lý Điện thoại - STEM',
+    description:
+      'Điểm danh QR tự động & quản lý tủ điện thoại 50 ô — Hệ sinh thái thaydieppro.vercel.app (Thầy Trương Minh Điệp).',
+    locale: 'vi_VN',
+  },
   appleWebApp: {
     capable: true,
     statusBarStyle: 'black-translucent',
