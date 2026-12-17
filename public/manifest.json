@@ -1,0 +1,25 @@
+{
+  "name": "Lopdiemdanh - Điểm danh QR & Quản lý Điện thoại STEM",
+  "short_name": "Lớp Điểm Danh",
+  "description": "Ứng dụng STEM-STEAM điểm danh mã QR thời gian thực & sơ đồ tủ quản lý điện thoại 50 ô — Thầy Trương Minh Điệp, TT GDNN-GDTX THỦ ĐỨC.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "orientation": "portrait-primary",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "/icons/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
